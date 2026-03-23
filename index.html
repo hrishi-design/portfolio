@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Portfolio - UI/UX Designer & Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <div class="logo-circle"></div>
+                <div class="logo-text">PORTFOLIO</div>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="navLogo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="toggle-icon">🌙</span>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- 1. HERO / LANDING SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-background">
+                <div class="gradient-orb orb-1"></div>
+                <div class="gradient-orb orb-2"></div>
+                <div class="gradient-orb orb-3"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Designing Experiences,</span>
+                        <span class="title-line">Not Just Screens</span>
+                    </h1>
+                    <p class="hero-subtitle">UI/UX Designer • Web Developer • Creative Technologist</p>
+                    <p class="hero-description">
+                        Transforming ideas into immersive digital experiences through strategic design thinking and cutting-edge development.
+                    </p>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="profile-card">
+                        <div class="profile-image-wrapper">
+                            <div class="profile-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                            <div class="profile-glow"></div>
+                        </div>
+                        <div class="profile-badge">Creative Design</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'})">
+                    <span>View Portfolio</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+                <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    <span>Get in Touch</span>
+                </button>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <div class="wheel"></div>
+            </div>
+        </section>
+
+        <!-- 2. SERVICES SECTION -->
+        <section class="services" id="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>What I Do</h2>
+                    <p>Comprehensive design and development solutions tailored to your vision</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card" data-service="design">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered interface design combining aesthetic appeal with functional excellence. Beautiful, intuitive designs that solve real problems.</p>
+                        <div class="service-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Wireframing</span>
+                            <span class="tag">Prototyping</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="development">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18l4-4-4-4"/>
+                                <polyline points="8 6l-4 4 4 4"/>
+                                <polyline points="14 4l-4 16"/>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Full-stack development with modern technologies. Responsive, performant websites that engage and convert users effectively.</p>
+                        <div class="service-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">React</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="branding">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                <polyline points="9 22 9 12 15 12 15 22"/>
+                            </svg>
+                        </div>
+                        <h3>Branding & Graphics</h3>
+                        <p>Complete brand identity solutions including logos, visual systems, and creative assets. Strategic branding that resonates with audiences.</p>
+                        <div class="service-tags">
+                            <span class="tag">Brand Strategy</span>
+                            <span class="tag">Visual Design</span>
+                            <span class="tag">Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PORTFOLIO PREVIEW SECTION -->
+        <section class="portfolio-preview" id="portfolio">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Featured Work</h2>
+                    <p>Curated projects showcasing design excellence and technical innovation</p>
+                </div>
+
+                <div class="portfolio-categories">
+                    <button class="category-btn active" data-category="all">All Projects</button>
+                    <button class="category-btn" data-category="websites">Websites</button>
+                    <button class="category-btn" data-category="ui-ux">UI/UX Apps</button>
+                    <button class="category-btn" data-category="branding">Branding</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item" data-category="websites">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>EventsBridge</h3>
+                                <p>Event Management Platform</p>
+                                <button class="view-btn" onclick="navigateToCaseStudy('eventbridge')">View Case Study →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-item" data-category="websites">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>E-Summit Website</h3>
+                                <p>Educational Summit Platform</p>
+                                <button class="view-btn" onclick="navigateToCaseStudy('esummit')">View Case Study →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="portfolio-item" data-category="ui-ux">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Dashboard Design</h3>
+                                <p>Analytics & Management UI</p>
+                                <button class="view-btn" onclick="navigateToCaseStudy('dashboard')">View Case Study →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="portfolio-item" data-category="branding">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>TROPIQ.X Branding</h3>
+                                <p>Event Brand Identity</p>
+                                <button class="view-btn" onclick="navigateToCaseStudy('tropiq')">View Case Study →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="portfolio-item" data-category="websites">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>KIIT E-Cell</h3>
+                                <p>Entrepreneurship Community Portal</p>
+                                <button class="view-btn" onclick="navigateToCaseStudy('ecell')">View Case Study →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="portfolio-item" data-category="ui-ux">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Mobile App Design</h3>
+                                <p>Fitness & Wellness Application</p>
+                                <button class="view-btn" onclick="navigateToCaseStudy('fitness')">View Case Study →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. WORK GALLERY PAGE -->
+        <section class="gallery" id="gallery">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Complete Gallery</h2>
+                    <p>Comprehensive collection of all design and development projects</p>
+                </div>
+
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Design</button>
+                    <button class="filter-btn" data-filter="app">App Design</button>
+                    <button class="filter-btn" data-filter="social">Social Media</button>
+                    <button class="filter-btn" data-filter="print">Print & Branding</button>
+                </div>
+
+                <div class="masonry-grid">
+                    <!-- Gallery items -->
+                    <div class="gallery-item" data-filter="web">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>Web Project 1</h3>
+                            <p>Web Design</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item tall" data-filter="app">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>App Design 1</h3>
+                            <p>Mobile UI/UX</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-filter="social">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>Social Campaign 1</h3>
+                            <p>Social Media</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-filter="print">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>Branding 1</h3>
+                            <p>Print Design</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-filter="web">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>Web Project 2</h3>
+                            <p>Web Design</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item tall" data-filter="print">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>Branding 2</h3>
+                            <p>Print Design</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-filter="app">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>App Design 2</h3>
+                            <p>Mobile UI/UX</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-filter="social">
+                        <div class="gallery-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="gallery-info">
+                            <h3>Social Campaign 2</h3>
+                            <p>Social Media</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CASE STUDY SECTION (Hidden, shown on click) -->
+        <section class="case-study" id="caseStudy" style="display: none;">
+            <button class="case-study-close" onclick="closeCaseStudy()">← Back</button>
+
+            <article class="case-study-content">
+                <!-- Header -->
+                <header class="case-study-header">
+                    <div class="case-study-image" id="caseStudyImage" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="case-study-header-content">
+                        <h1 id="caseStudyTitle">Project Title</h1>
+                        <p id="caseStudySubtitle" class="case-study-subtitle">Project description</p>
+                        <div class="case-study-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year</span>
+                                <span id="caseStudyYear">2024</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role</span>
+                                <span id="caseStudyRole">Designer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Tools</span>
+                                <span id="caseStudyTools">Figma, HTML, CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- Problem Section -->
+                <section class="case-study-section">
+                    <h2>The Challenge</h2>
+                    <div class="section-content">
+                        <div class="text-content">
+                            <p>Understanding the user pain points and market opportunities aligned with business objectives.</p>
+                        </div>
+                        <div class="visual-content" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    </div>
+                </section>
+
+                <!-- Goals Section -->
+                <section class="case-study-section">
+                    <h2>Goals & Strategy</h2>
+                    <div class="goals-list">
+                        <div class="goal-item">
+                            <div class="goal-number">01</div>
+                            <div class="goal-text">
+                                <h3>User-Centered Design</h3>
+                                <p>Create intuitive interfaces based on comprehensive user research and testing.</p>
+                            </div>
+                        </div>
+                        <div class="goal-item">
+                            <div class="goal-number">02</div>
+                            <div class="goal-text">
+                                <h3>Technical Excellence</h3>
+                                <p>Develop fully responsive, performant solutions meeting modern standards.</p>
+                            </div>
+                        </div>
+                        <div class="goal-item">
+                            <div class="goal-number">03</div>
+                            <div class="goal-text">
+                                <h3>Brand Consistency</h3>
+                                <p>Maintain visual harmony and cohesive brand experience across all touchpoints.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Design Process Section -->
+                <section class="case-study-section">
+                    <h2>Design Process</h2>
+                    <div class="process-timeline">
+                        <div class="process-item">
+                            <div class="process-circle">📊</div>
+                            <h3>Research & Discovery</h3>
+                            <p>In-depth market analysis and user interviews to inform design decisions.</p>
+                        </div>
+                        <div class="timeline-line"></div>
+                        <div class="process-item">
+                            <div class="process-circle">✏️</div>
+                            <h3>Wireframing</h3>
+                            <p>Low-fidelity layouts establishing information architecture and user flows.</p>
+                        </div>
+                        <div class="timeline-line"></div>
+                        <div class="process-item">
+                            <div class="process-circle">🎨</div>
+                            <h3>Visual Design</h3>
+                            <p>High-fidelity UI designs with attention to typography, color, and interaction patterns.</p>
+                        </div>
+                        <div class="timeline-line"></div>
+                        <div class="process-item">
+                            <div class="process-circle">⚙️</div>
+                            <h3>Development & Testing</h3>
+                            <p>Implementation with rigorous testing ensuring cross-browser compatibility.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Results Section -->
+                <section class="case-study-section">
+                    <h2>Results & Impact</h2>
+                    <div class="results-grid">
+                        <div class="result-card">
+                            <div class="result-number">150%</div>
+                            <div class="result-text">Increase in user engagement</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-number">3.5s</div>
+                            <div class="result-text">Average page load time</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-number">98%</div>
+                            <div class="result-text">Mobile responsiveness score</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-number">12M</div>
+                            <div class="result-text">Project reach & impressions</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Mockups Section -->
+                <section class="case-study-section">
+                    <h2>Final Design</h2>
+                    <div class="mockups-container">
+                        <div class="mockup" id="mockup1" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="mockup" id="mockup2" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    </div>
+                </section>
+            </article>
+        </section>
+
+        <!-- 6. CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <div class="section-container">
+                <div class="contact-content">
+                    <div class="contact-text">
+                        <h2>Let's Create Something Amazing</h2>
+                        <p>Have a project in mind? I'd love to hear from you. Let's collaborate and bring your vision to life.</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <h3>Get in Touch</h3>
+                            <p>Reach out directly or connect on social media</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <a href="mailto:contact@portfolio.com" class="contact-item">
+                                <span class="contact-icon">✉️</span>
+                                <div>
+                                    <p class="contact-label">Email</p>
+                                    <p class="contact-value">contact@designer.com</p>
+                                </div>
+                            </a>
+
+                            <a href="tel:+1234567890" class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <div>
+                                    <p class="contact-label">Phone</p>
+                                    <p class="contact-value">+1 (234) 567-890</p>
+                                </div>
+                            </a>
+
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <div>
+                                    <p class="contact-label">Location</p>
+                                    <p class="contact-value">New Delhi, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="#" class="social-link">
+                                <span>LinkedIn</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.39v-1.2h-2.66v8.37h2.66v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.66M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span>GitHub</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.868-.013-1.703-2.782.603-3.369-1.343-3.369-1.343-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.544 2.914 1.184.092-.923.35-1.544.636-1.9-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span>Twitter</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75-2.35 7-7 7-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0323 3z"/>
+                                </svg>
+                            </a>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 2rem;">
+                            <span>Start a Project</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="section-container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>Portfolio</h4>
+                        <p>Premium design and development showcasing modern UI/UX excellence.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">UI/UX Design</a></li>
+                            <li><a href="#">Web Development</a></li>
+                            <li><a href="#">Branding</a></li>
+                            <li><a href="#">Consulting</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Premium Portfolio. All rights reserved.</p>
+                    <p>Crafted with precision and passion</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
